@@ -1,0 +1,8 @@
+PyQt5>=5.15.0
+pywinctl>=0.0.52
+psutil>=5.9.0
+pywin32>=303; sys_platform == 'win32'
+pyobjc-framework-Quartz>=9.0; sys_platform == 'darwin'
+pyobjc-framework-Cocoa>=9.0; sys_platform == 'darwin'
+pyobjc-framework-ApplicationServices>=9.0; sys_platform == 'darwin'
+pyobjc-framework-CoreServices>=9.0; sys_platform == 'darwin'

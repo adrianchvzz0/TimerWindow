@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Permisos básicos de sandbox -->
+    <key>com.apple.security.app-sandbox</key>
+    <false/>
+    
+    <!-- Permisos de automatización -->
+    <key>com.apple.security.automation.apple-events</key>
+    <true/>
+    
+    <!-- Permisos de seguridad -->
+    <key>com.apple.security.cs.allow-unsigned-executable-memory</key>
+    <true/>
+    <key>com.apple.security.cs.allow-jit</key>
+    <true/>
+    <key>com.apple.security.cs.disable-library-validation</key>
+    <true/>
+    
+    <!-- Permisos de hardware -->
+    <key>com.apple.security.device.audio-input</key>
+    <true/>
+    
+    <!-- Permisos de archivos -->
+    <key>com.apple.security.files.user-selected.read-write</key>
+    <true/>
+    <key>com.apple.security.files.downloads.read-write</key>
+    <true/>
+    <key>com.apple.security.files.all</key>
+    <true/>
+    
+    <!-- Permisos de red -->
+    <key>com.apple.security.network.client</key>
+    <true/>
+    <key>com.apple.security.network.server</key>
+    <true/>
+    
+    <!-- Permisos de depuración -->
+    <key>com.apple.security.get-task-allow</key>
+    <true/>
+    
+    <!-- Permisos de accesibilidad y automatización -->
+    <key>com.apple.security.temporary-exception.apple-events</key>
+    <array>
+        <string>com.apple.systemevents</string>
+        <string>com.apple.Safari</string>
+        <string>com.google.Chrome</string>
+        <string>org.mozilla.firefox</string>
+        <string>com.microsoft.edgemac</string>
+        <string>com.brave.Browser</string>
+    </array>
+</dict>
+</plist>
